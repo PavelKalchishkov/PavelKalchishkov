@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Pavel Kalchishkov</h1>
 <h3 align="center">A full-stack developer</h3>
 
-- 🌍 I'm based in **Ruse / Sofia / Varna, Bulgaria**
+- 🌍 I'm based in **Ruse Bulgaria**
 
 - 🌱 I’m currently improving my skills with **Python and Django**
 
