@@ -3,7 +3,7 @@
 
 - 🌍 I'm based in **Ruse Bulgaria**
 
-- 🌱 I’m currently improving my skills with **Python and Django**
+- 🌱 I’m currently improving my skills in **Python and Django**
 
 - 📫 How to reach me **pavelkalchishkov@gmail.com**
 
