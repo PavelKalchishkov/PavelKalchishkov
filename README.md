@@ -12,10 +12,10 @@
 <a href="https://instagram.com/pavel_kalchiskov" target="blank">
   <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pavel_kalchiskov" height="30" width="40" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="blank">
+<a href="https://www.linkedin.com/in/Pavel Kalchishkov" target="blank">
   <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="linkedin" height="30" width="40" />
 </a>
-<a href="https://github.com/YOUR-GITHUB-USERNAME" target="blank">
+<a href="https://github.com/PavelKalchishkov" target="blank">
   <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" height="30" width="40" />
 </a>
 </p>
