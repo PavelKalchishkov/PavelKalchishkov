@@ -16,7 +16,10 @@
   <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="linkedin" height="30" width="40" />
 </a>
 <a href="https://github.com/PavelKalchishkov" target="blank">
-  <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" height="30" width="40" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" />
+    <img align="center" src="https://cdn.simpleicons.org/github/181717" alt="github" height="30" width="40" />
+  </picture>
 </a>
 </p>
 
