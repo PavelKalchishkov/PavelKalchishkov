@@ -25,7 +25,7 @@
 
 <h3 align="left">Activity:</h3>
 <p align="center">
-  <img src="./activity.svg" alt="Share of commits, code reviews, issues and pull requests" width="460" />
+  <img src="./activity.svg" alt="Contributions in the last year, split into commits, code reviews, issues and pull requests" width="460" />
 </p>
 
 <h3 align="left">Languages and Tools:</h3>

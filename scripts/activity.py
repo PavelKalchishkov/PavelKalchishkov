@@ -1,4 +1,5 @@
-"""Draws activity.svg: a cross of commits, code review, issues and pull requests.
+"""Draws activity.svg: last year's contribution squares and a cross of commits,
+code review, issues and pull requests.
 
 In GitHub Actions it reads GITHUB_TOKEN and GITHUB_REPOSITORY_OWNER.
 Run with --empty to draw the placeholder without contacting GitHub.
@@ -20,16 +21,27 @@ query($login: String!) {
       totalPullRequestReviewContributions
       totalIssueContributions
       totalPullRequestContributions
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { weekday contributionLevel } }
+      }
     }
   }
 }
 """
 
 CX, CY, ARM = 230, 140, 90
+CALENDAR_HEIGHT = 100
+LEVELS = {
+    "FIRST_QUARTILE": 0.35,
+    "SECOND_QUARTILE": 0.55,
+    "THIRD_QUARTILE": 0.8,
+    "FOURTH_QUARTILE": 1,
+}
 
 
-def fetch_counts():
-    """Returns [commits, reviews, issues, pull requests] for the last year."""
+def fetch_activity():
+    """Returns ([commits, reviews, issues, pull requests], calendar) for the last year."""
     body = json.dumps(
         {"query": QUERY, "variables": {"login": os.environ["GITHUB_REPOSITORY_OWNER"]}}
     ).encode()
@@ -43,15 +55,33 @@ def fetch_counts():
     if result.get("errors"):
         sys.exit(f"GitHub API error: {result['errors']}")
     data = result["data"]["user"]["contributionsCollection"]
-    return [
+    counts = [
         data["totalCommitContributions"],
         data["totalPullRequestReviewContributions"],
         data["totalIssueContributions"],
         data["totalPullRequestContributions"],
     ]
+    return counts, data["contributionCalendar"]
 
 
-def render(counts, note):
+def render_calendar(calendar):
+    parts = [
+        f'<text x="{CX}" y="16" text-anchor="middle" font-size="13">'
+        f'{calendar["totalContributions"]:,} contributions in the last year</text>'
+    ]
+    weeks = calendar["weeks"]
+    left = CX - (len(weeks) * 8.4 - 1.4) / 2
+    for column, week in enumerate(weeks):
+        for day in week["contributionDays"]:
+            opacity = LEVELS.get(day["contributionLevel"])
+            fill = f'fill="#40c463" fill-opacity="{opacity}"' if opacity else 'fill-opacity="0.18"'
+            x = round(left + column * 8.4, 1)
+            y = round(30 + day["weekday"] * 8.4, 1)
+            parts.append(f'<rect x="{x}" y="{y}" width="7" height="7" rx="1.5" {fill}/>')
+    return parts
+
+
+def render(counts, note, calendar=None):
     total = sum(counts)
     largest = max(counts) or 1
     # Order matches counts: left, top, right, bottom.
@@ -68,9 +98,13 @@ def render(counts, note):
         ("Pull requests", CX, CY + ARM + 22, "middle"),
     ]
 
+    offset = CALENDAR_HEIGHT if calendar else 0
+    height = 300 + offset
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="460" height="{height}" viewBox="0 0 460 {height}" '
         'font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">',
+        *(render_calendar(calendar) if calendar else []),
+        f'<g transform="translate(0 {offset})">',
         f'<path d="M{CX - ARM} {CY}H{CX + ARM}M{CX} {CY - ARM}V{CY + ARM}" stroke="#40c463" stroke-width="2"/>',
     ]
     if total:
@@ -86,7 +120,7 @@ def render(counts, note):
         parts.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}">{percent}</text>')
         parts.append(f'<text x="{x}" y="{y + 15}" text-anchor="{anchor}">{name}</text>')
     parts.append(f'<text x="{CX}" y="290" text-anchor="middle" font-size="11">{note}</text>')
-    parts.append("</svg>")
+    parts.append("</g></svg>")
     return "\n".join(parts) + "\n"
 
 
@@ -94,7 +128,8 @@ def main():
     if "--empty" in sys.argv:
         svg = render([0, 0, 0, 0], "Waiting for the first update")
     else:
-        svg = render(fetch_counts(), "Public activity in the last year")
+        counts, calendar = fetch_activity()
+        svg = render(counts, "Public activity in the last year", calendar)
     OUTPUT.write_text(svg, encoding="utf-8")
 
 
