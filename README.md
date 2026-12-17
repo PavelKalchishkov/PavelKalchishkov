@@ -25,9 +25,9 @@
 
 <h3 align="left">Live projects:</h3>
 
-- 🛣️ **[PATCH](https://patch-production-fb84.up.railway.app/)**: report road damage with a photo, then follow it on a public map until it's repaired
+- **[PATCH](https://patch-production-fb84.up.railway.app/)**: report road damage with a photo, then follow it on a public map until it's repaired
 
-- 🎲 **[Trivion](https://web-platform-for-trivia-games-production.up.railway.app/)**: create your own trivia boards and host team games with friends
+- **[Trivion](https://web-platform-for-trivia-games-production.up.railway.app/)**: create your own trivia boards and host team games with friends
 
 <h3 align="left">Activity:</h3>
 <p align="center">
