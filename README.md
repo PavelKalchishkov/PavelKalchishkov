@@ -1,79 +1,37 @@
-<h1 align="center">Hi 👋, I'm Pavel Kalchishkov</h1>
-<h3 align="center">A full-stack developer</h3>
+# Hi, I'm Pavel Kalchishkov
 
-- 🌍 I'm based in **Ruse Bulgaria**
+**Full-stack developer in Ruse, Bulgaria. I build web apps with Python, Django and PostgreSQL, and I also work in Java and Spring Boot.**
 
-- 🌱 I’m currently improving my skills in **Python and Django**
+I'm currently working on [PATCH](https://github.com/PavelKalchishkov/PATCH), a web app that takes road damage from a citizen's photo to a finished repair.
 
-- 📫 How to reach me **pavelkalchishkov@gmail.com**
+[Email](mailto:pavelkalchishkov@gmail.com) · [Instagram](https://instagram.com/pavel_kalchiskov)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/pavel_kalchiskov" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pavel_kalchiskov" height="30" width="40" />
-</a>
-<a href="https://www.linkedin.com/in/Pavel Kalchishkov" target="blank">
-  <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="linkedin" height="30" width="40" />
-</a>
-<a href="https://github.com/PavelKalchishkov" target="blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" />
-    <img align="center" src="https://cdn.simpleicons.org/github/181717" alt="github" height="30" width="40" />
-  </picture>
-</a>
+## Featured project: PATCH
+
+Citizens photograph road damage, inspectors verify it, contractors repair it, and everyone can follow progress on a map. I'm building it in a team of four.
+
+- **My work includes** the contractor repair workflow, the map zone editor, notifications and public report pages.
+- **Under the hood:** PostGIS for zones and streets, private S3 photo storage, repair cost estimates, and a Bulgarian and English interface.
+- **Built with** Django, PostgreSQL/PostGIS, JavaScript and Docker, with tests running on pull requests.
+
+[See the code →](https://github.com/PavelKalchishkov/PATCH)
+
+## More projects
+
+- **[Company Management System](https://github.com/PavelKalchishkov/Company-Managment-System)** (Django, PostgreSQL, Chart.js): runs a company's clients, employees, products, orders and invoices, with role-based permissions and sales charts. My university final project.
+- **[Online Shop](https://github.com/PavelKalchishkov/Online-Shop)** (Django, PostgreSQL): a shop with a product catalog, cart, virtual currency and separate admin, employee and customer roles. My SoftUni final project.
+- **[Forum API](https://github.com/PavelKalchishkov/forum)** (Java 21, Spring Boot, PostgreSQL): a REST API for posts and replies with JWT authentication and an OpenAPI spec. Built with a collaborator.
+- **[Data Engine Library](https://github.com/PavelKalchishkov/DataEngineLibrary)** (Java, Maven): turns flat text files into validated Java objects using custom annotations and reflection.
+- **[Chess](https://github.com/PavelKalchishkov/Chess-Game-in-Python)** (Python, CustomTkinter): a two-player desktop game with legal-move highlighting, check and stalemate detection, and custom boards and pieces.
+
+## Tools I use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,django,java,spring,js,html,css,postgres,mysql,docker,git,cs,cpp&theme=dark" alt="Python, Django, Java, Spring, JavaScript, HTML, CSS, PostgreSQL, MySQL, Docker, Git, C# and C++" />
 </p>
 
-<h3 align="left">Activity:</h3>
+## Activity
+
 <p align="center">
   <img src="./activity.svg" alt="Contributions in the last year, split into commits, code reviews, issues and pull requests" width="460" />
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-
-<h4 align="left">Languages</h4>
-<p align="left">
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-</p>
-
-<h4 align="left">Web</h4>
-<p align="left">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-  </a>
-</p>
-
-<h4 align="left">Databases and tools</h4>
-<p align="left">
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
 </p>

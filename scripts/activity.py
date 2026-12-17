@@ -1,5 +1,5 @@
-"""Draws activity.svg: last year's contribution squares and a cross of commits,
-code review, issues and pull requests.
+"""Draws activity.svg: a cross of commits, code review, issues and pull
+requests, with last year's contribution squares below it.
 
 In GitHub Actions it reads GITHUB_TOKEN and GITHUB_REPOSITORY_OWNER.
 Run with --empty to draw the placeholder without contacting GitHub.
@@ -31,6 +31,7 @@ query($login: String!) {
 """
 
 CX, CY, ARM = 230, 140, 90
+CROSS_HEIGHT = 320
 CALENDAR_HEIGHT = 100
 LEVELS = {
     "FIRST_QUARTILE": 0.35,
@@ -98,13 +99,10 @@ def render(counts, note, calendar=None):
         ("Pull requests", CX, CY + ARM + 22, "middle"),
     ]
 
-    offset = CALENDAR_HEIGHT if calendar else 0
-    height = 300 + offset
+    height = CROSS_HEIGHT + (CALENDAR_HEIGHT if calendar else 0)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="460" height="{height}" viewBox="0 0 460 {height}" '
         'font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">',
-        *(render_calendar(calendar) if calendar else []),
-        f'<g transform="translate(0 {offset})">',
         f'<path d="M{CX - ARM} {CY}H{CX + ARM}M{CX} {CY - ARM}V{CY + ARM}" stroke="#40c463" stroke-width="2"/>',
     ]
     if total:
@@ -120,7 +118,11 @@ def render(counts, note, calendar=None):
         parts.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}">{percent}</text>')
         parts.append(f'<text x="{x}" y="{y + 15}" text-anchor="{anchor}">{name}</text>')
     parts.append(f'<text x="{CX}" y="290" text-anchor="middle" font-size="11">{note}</text>')
-    parts.append("</g></svg>")
+    if calendar:
+        parts.append(f'<g transform="translate(0 {CROSS_HEIGHT})">')
+        parts += render_calendar(calendar)
+        parts.append("</g>")
+    parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
 
