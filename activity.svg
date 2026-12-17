@@ -368,6 +368,7 @@
 <rect x="444.9" y="38.4" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.55"/>
 <rect x="444.9" y="46.8" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.35"/>
 <rect x="444.9" y="55.2" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.55"/>
+<rect x="444.9" y="63.6" width="7" height="7" rx="1.5" fill-opacity="0.18"/>
 <g transform="translate(0 100)">
 <path d="M140 140H320M230 50V230" stroke="#40c463" stroke-width="2"/>
 <polygon points="140.0,140.0 230.0,127.8 230.0,140.0 230.0,161.9" fill="#40c463" fill-opacity="0.45" stroke="#40c463" stroke-width="2"/>
