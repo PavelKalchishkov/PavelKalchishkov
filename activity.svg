@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 420" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">
 <path d="M140 140H320M230 50V230" stroke="#40c463" stroke-width="2"/>
-<polygon points="140.0,140.0 230.0,129.0 230.0,140.0 230.0,159.8" fill="#40c463" fill-opacity="0.45" stroke="#40c463" stroke-width="2"/>
+<polygon points="140.0,140.0 230.0,124.6 230.0,140.0 230.0,159.8" fill="#40c463" fill-opacity="0.45" stroke="#40c463" stroke-width="2"/>
 <circle cx="140.0" cy="140.0" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2"/>
-<circle cx="230.0" cy="129.0" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2"/>
+<circle cx="230.0" cy="124.6" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2"/>
 <circle cx="230.0" cy="140.0" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2"/>
 <circle cx="230.0" cy="159.8" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2"/>
-<text x="128" y="136" text-anchor="end">75%</text>
+<text x="128" y="136" text-anchor="end">72%</text>
 <text x="128" y="151" text-anchor="end">Commits</text>
-<text x="230" y="24" text-anchor="middle">9%</text>
+<text x="230" y="24" text-anchor="middle">12%</text>
 <text x="230" y="39" text-anchor="middle">Code review</text>
 <text x="332" y="136" text-anchor="start">0%</text>
 <text x="332" y="151" text-anchor="start">Issues</text>
@@ -15,7 +15,7 @@
 <text x="230" y="267" text-anchor="middle">Pull requests</text>
 <text x="230" y="290" text-anchor="middle" font-size="11">Public activity in the last year</text>
 <g transform="translate(0 320)">
-<text x="230" y="16" text-anchor="middle" font-size="13">184 contributions in the last year</text>
+<text x="230" y="16" text-anchor="middle" font-size="13">187 contributions in the last year</text>
 <rect x="8.1" y="30.0" width="7" height="7" rx="1.5" fill-opacity="0.18"/>
 <rect x="8.1" y="38.4" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.35"/>
 <rect x="8.1" y="46.8" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.35"/>
@@ -385,6 +385,7 @@
 <rect x="444.9" y="46.8" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.55"/>
 <rect x="444.9" y="55.2" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.55"/>
 <rect x="444.9" y="63.6" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="1"/>
-<rect x="444.9" y="72.0" width="7" height="7" rx="1.5" fill-opacity="0.18"/>
+<rect x="444.9" y="72.0" width="7" height="7" rx="1.5" fill="#40c463" fill-opacity="0.55"/>
+<rect x="444.9" y="80.4" width="7" height="7" rx="1.5" fill-opacity="0.18"/>
 </g>
 </svg>
